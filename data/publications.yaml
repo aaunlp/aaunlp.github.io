@@ -8,16 +8,6 @@
   themes: ["Security, Privacy & Safety"]
   impact: "Shows how the number of sampling steps affects the likelihood of a diffusion language model reproducing training text verbatim."
 
-- title: "Retrieving Patristic References and Modelling Topics in Bullinger’s Reformation Correspondence"
-  authors: "Lena Pickartz, Philipp Schaer, and Phillip B. Ströbel"
-  venue: "arXiv · Accepted at CHR 2027"
-  year: 2026
-  type: Preprint
-  url: https://arxiv.org/abs/2611.25247
-  faculty: []
-  themes: ["Knowledge, Evidence & Reasoning", "Communities, Domains & Consequences"]
-  impact: "Investigates how to find references to early Christian writings and trace recurring topics in Heinrich Bullinger’s correspondence."
-
 - title: "When Topology Betrays Privacy: Lattice-Based Reconstruction Attacks on Secure Aggregation in Decentralized Federated Learning"
   authors: "Wenrui Yu, Changlong Ji, Johannes Bjerva, and Qiongxiu Li"
   venue: "CCS 2026"
@@ -27,15 +17,6 @@
   faculty: [Johannes Bjerva]
   themes: ["Security, Privacy & Safety"]
   impact: "Shows how colluding nodes can reconstruct private model updates from local secure aggregates in sparse decentralized federated learning, enabling recovery of private training data."
-
-- title: "Automatic Evaluation of Mental Health Stigma in Online Communication"
-  authors: "Naomi Baes, Jemima Kang, Nick Haslam, Chris Groot, Alsa Wu, Luc Raszewski, and Yulia Otmakhova"
-  venue: "AACL-IJCNLP 2026"
-  year: 2026
-  type: Conference paper
-  url: https://aclanthology.org/2026.aacl-long.120/
-  faculty: []
-  themes: ["Communities, Domains & Consequences", "Factuality, Reliability & Evaluation"]
 
 - title: "An Analysis of Source-Side Diversity in Machine Translation Evaluation"
   authors: "Esther Ploeger, Johannes Bjerva, Dong Nguyen, and Robert Östling"
