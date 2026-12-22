@@ -13,6 +13,7 @@
     <h3><a href="{{ $paper.url }}">{{ $paper.title }}</a></h3>
     <p class="publication-authors">{{ $paper.authors }}</p>
     {{ with $paper.impact }}<p>{{ . }}</p>{{ end }}
+    {{ with $paper.proceedings }}<p><a class="text-link" href="{{ . }}" aria-label="Proceedings for {{ $paper.title }}">Proceedings <span aria-hidden="true">↗</span></a></p>{{ end }}
     <ul class="publication-themes" aria-label="Research themes">{{ range $paper.themes }}<li class="publication-theme {{ index $themeClasses . }}">{{ . }}</li>{{ end }}</ul>
   </div>
 </article>

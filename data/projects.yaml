@@ -75,6 +75,9 @@
   funder: Coefficient Giving · Technical AI Safety Research
   amount: DKK 2.4m
   pi: Johannes Bjerva
+  people:
+    - Anahita Baninajjar
+    - Anna Lackner
   themes:
     - Formal semantics
     - AI safety
@@ -136,7 +139,7 @@
   amount: DKK 1.07m
   pi: Johannes Bjerva
   people:
-    - Rasmus Thyge Aavang Jensen
+    - Rasmus T. Aavang
   partners:
     - Alipes ApS
   themes:
@@ -175,8 +178,10 @@
 - title: Mode Collapse Robust LLMs
   slug: mode-collapse
   acronym: DARA PhD fellowship
-  dates: Starts 15 November 2026
+  dates: November 2026 – August 2029
+  # https://vbn.aau.dk/en/projects/mode-collapse-robust-llms/
   start: "2026-11-15"
+  end: "2029-08-14"
   fellow: Luc Raszewski
   supervisors: [Dustin Wright, Johannes Bjerva]
   funder: Danish Advanced Research Academy · Novo Nordisk Foundation

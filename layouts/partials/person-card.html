@@ -24,6 +24,17 @@
     {{ end }}
     <div class="card-links">
       {{ with $person.url }}<a href="{{ . | relURL }}">Research profile <span aria-hidden="true">→</span></a>{{ end }}
+      {{ with $person.project }}
+        {{ range first 1 (where site.Data.projects "slug" .) }}<a href="{{ printf "projects/#%s" .slug | relURL }}">{{ .acronym }} <span aria-hidden="true">→</span></a>{{ end }}
+      {{ end }}
+      {{ if not $person.url }}
+        {{ $author := $person.publication_author | default $person.name }}
+        {{ $hasPapers := false }}
+        {{ range site.Data.publications }}{{ if in .authors $author }}{{ $hasPapers = true }}{{ break }}{{ end }}{{ end }}
+        {{ if $hasPapers }}
+          <a href="{{ printf "%s?q=%s" ("publications/" | relURL) ($author | urlquery) | safeURL }}">Publications <span aria-hidden="true">→</span></a>
+        {{ end }}
+      {{ end }}
       {{ with $person.vbn }}<a href="{{ . }}">VBN <span aria-hidden="true">↗</span></a>{{ end }}
     </div>
   </div>

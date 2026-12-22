@@ -1,3 +1,21 @@
+- date: 2026-12-22
+  label: Research
+  title: "When do diffusion language models reproduce their training data?"
+  text: "The same model can reveal different amounts of memorised text depending on how it generates an answer. In their NeurIPS 2026 paper, Xiaoyu Luo, Wenrui Yu, Qiongxiu Li and Johannes Bjerva show that using more sampling steps can make exact copies of training passages more likely."
+  url: /publications/?q=Characterizing+Memorization&year=2026
+
+- date: 2026-11-30
+  label: In the media
+  title: "How did conversational AI get here?"
+  text: "In the Danish newspaper Politiken, Johannes Bjerva traced the developments from GPT-1 to ChatGPT and recalled the early debate over releasing models that could write convincing prose."
+  url: https://vbn.aau.dk/en/clippings/det-er-lidt-af-et-tilf%C3%A6lde-at-vi-alle-kan-skrive-med-en-chatbot/
+
+- date: 2026-11-15
+  label: People
+  title: "Luc Raszewski joins AAU NLP as a DARA PhD fellow"
+  text: "Can language models learn to give safer answers without losing the variety of ideas they express? Luc Raszewski is studying this question with Dustin Wright and Johannes Bjerva through a fellowship from the Danish Advanced Research Academy."
+  url: /projects/#mode-collapse
+
 - date: 2026-11-02
   label: "People"
   title: "Marcell Fekete and Yiyi Chen begin postdoctoral positions"
@@ -16,6 +34,24 @@
   text: "Ivaylo Mitov joined the group as a PhD fellow on 1 October 2026. He is part of LM²-SEC, our Novo Nordisk Foundation-funded programme on linguistically motivated language-model security."
   url: "/people/#ivaylo-mitov"
 
+- date: 2026-10-22
+  label: Events
+  title: "Copenhagen NLP Symposium returns for its second year"
+  text: "Ahead of EMNLP, researchers and students met at Panum for invited talks and poster sessions. Johannes Bjerva, Ernests Lavrinovics and Russa Biswas co-organised the symposium with colleagues from the University of Copenhagen and the IT University of Copenhagen."
+  url: https://cphnlp.github.io/
+
+- date: 2026-10-08
+  label: Awards
+  title: "D3A Audience Award for research on model activations"
+  text: "Josephine Marie Bakka, Dustin Wright and Johannes Bjerva received an Audience Award for their poster “Three Attacks, One Direction in Activation Space?” This is the second year in a row that AAU NLP researchers have received a D3A Audience Award, following MultiHal in 2025."
+  url: https://vbn.aau.dk/en/prizes/d3a-audience-award/
+
+- date: 2026-09-30
+  label: Research
+  title: "Web searches turn up a wider range of claims than language models"
+  text: "Dustin Wright and colleagues compared 1.7 million answers across 155 topics. Each of the 27 language models they tested produced a narrower range of claims than the top web search results. Giving models access to external sources helped close the gap."
+  url: https://www.aau.dk/ai-generated-information-is-still-less-diverse-than-a-traditional-web-search-n177964
+
 - date: 2026-09-04
   label: People
   title: Six new researchers join AAU NLP
@@ -27,6 +63,12 @@
   title: Five papers at EMNLP 2026
   text: Four Main Conference papers span multilingual language modelling, vision-language models, embedding security, and epistemic diversity. They include Tao's first paper and the final PhD thesis papers for Marcell and Yiyi. A fifth contribution was accepted to the System Demonstrations track.
   url: /publications/?q=EMNLP&year=2026
+
+- date: 2026-07-07
+  label: Awards
+  title: "ACL 2026 SAC Highlight for “How Good is Your Wikipedia?”"
+  text: "Kushal Tatariya and colleagues, including Esther Ploeger, Johannes Bjerva and Heather Lent, received a Senior Area Chair Highlight for their audit of Wikipedia editions. The study examines how the quality of multilingual training data varies across languages."
+  url: https://vbn.aau.dk/en/publications/how-good-is-your-wikipedia-auditing-data-quality-for-low-resource-2/prizes/
 
 - date: 2026-05-01
   label: Projects

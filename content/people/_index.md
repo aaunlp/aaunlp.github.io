@@ -1,4 +1,4 @@
 ---
 title: People
-description: Faculty, researchers, incoming members, and alumni of AAU NLP.
+description: Faculty, research staff, PhD fellows and alumni of AAU NLP.
 ---

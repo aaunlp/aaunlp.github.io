@@ -101,7 +101,7 @@
     - Trustworthy AI
     - Privacy-preserving ML
     - AI verification
-  summary: Xikun develops trustworthy and responsible AI, with a focus on privacy-preserving methods and AI verification for secure and reliable systems.
+  summary: Xikun studies how to verify machine learning systems while protecting the privacy of the data they use.
 
 - name: Anahita Baninajjar
   slug: anahita-baninajjar
@@ -121,7 +121,7 @@
   focus:
     - Trustworthy AI
     - LLM security
-  summary: Anahita works on trustworthy AI and language-model security, including methods that support robust and verifiable learning systems.
+  summary: Anahita studies how the internal representations of language models relate to their behaviour and safety. She works on the Formal Semantic Methods for AI Safety project.
 
 - name: Yingming Wang
   slug: yingming-wang
@@ -143,10 +143,11 @@
   focus:
     - Safety & Security
     - Interpretability
-  summary: Yingming spent six months as a research assistant in AAU NLP, studying the trustworthiness of LLMs and LLM-based agents with particular attention to linguistically motivated approaches. He is starting a PhD with Shaoxiong Ji, who is an assistant professor at the University of Turku and a principal investigator at ELLIS Institute Finland.
+  summary: Yingming spent six months as a research assistant in AAU NLP, studying the trustworthiness of LLMs and LLM-based agents with particular attention to linguistically motivated approaches. He now works on AI for health with Shaoxiong Ji at the University of Turku and ELLIS Institute Finland.
 
 - name: Marcell Richard Fekete
   slug: marcell-fekete
+  publication_author: Marcell Fekete
   initials: MF
   group: Research Staff
   role: Postdoc
@@ -210,13 +211,13 @@
     - Efficient modelling
   summary: Ernests studies LLM factuality and hallucinations, knowledge-enhanced models, multilingual evaluation, and efficient model compression.
 
-- name: Rasmus Thyge Aavang Jensen
+- name: Rasmus T. Aavang
   slug: rasmus-jensen
-  initials: RJ
+  initials: RA
   group: PhD Fellows
   role: Industrial PhD · with Alipes ApS
   image: "https://vbn.aau.dk/files-asset/743310001/1661871478222.jpeg?f=jpg&w=480"
-  vbn: https://vbn.aau.dk/en/persons/rtaj/
+  vbn: https://vbn.aau.dk/en/persons/rasmus-t-aavang/
   timeline:
     label: PhD at AAU NLP
     start: "2024-09-01"
@@ -225,9 +226,9 @@
     horizon_months: 36
     kind: phd
   focus:
-    - linguistics and NLP
-    - AI evaluation
-  summary: Rasmus researches ways to verify KPI extraction, particularly numerical claims. This work is grounded in spoken dialogue such as earnings calls.
+    - Financial NLP
+    - Factuality
+  summary: Rasmus studies how to check the financial figures that language models extract from earnings calls and company filings.
 
 - name: Josephine Marie Bakka
   slug: josephine-bakka
@@ -246,7 +247,7 @@
   focus:
     - AI security
     - LLM security
-  summary: Josephine researches security questions in AI and large language models as part of the interdisciplinary AI:SECURITY lab.
+  summary: Josephine studies how to evaluate language models used for threat modelling and whether different attacks produce similar changes in a model’s internal activations.
 
 - name: Xiaoyu Luo
   slug: xiaoyu-luo
@@ -270,6 +271,7 @@
 
 - name: Ren Tao
   slug: ren-tao
+  publication_author: Tao Ren
   initials: RT
   group: PhD Fellows
   role: PhD Fellow · LM²-SEC
@@ -285,7 +287,7 @@
   focus:
     - Neural probing
     - Hidden representations
-  summary: Tao investigates hidden representations and model behaviour through activation analysis and controlled perturbations.
+  summary: Tao studies how multilingual models represent languages. He measures how changes to a model’s activations affect which language it produces.
 
 - name: Dorielle Lonke
   slug: dorielle-lonke
@@ -310,6 +312,7 @@
   initials: DD
   group: PhD Fellows
   role: PhD Fellow · TRUST
+  vbn: https://vbn.aau.dk/en/persons/ddd/
   timeline:
     label: PhD at AAU NLP
     start: "2026-09-01"
@@ -317,10 +320,14 @@
     end_text: "3 years"
     horizon_months: 36
     kind: phd
-  summary: Research profile to follow.
+  focus:
+    - Interpretability
+    - Model oversight
+  summary: Davis studies which texts can steer a language model towards a particular internal state. He uses this approach to investigate hidden model behaviour and how to detect backdoors.
 
 - name: Anna Lackner
   slug: anna-lackner
+  project: fs-ais
   initials: AL
   group: Research Staff
   role: Research Assistant
@@ -332,10 +339,14 @@
     end_text: "12 months"
     horizon_months: 12
     kind: staff
-  summary: Research profile to follow.
+  focus:
+    - Formal semantics
+    - AI safety
+  summary: Anna works on Formal Semantic Methods for AI Safety, a project that uses linguistic analysis to understand why language models fail across languages.
 
 - name: Ivaylo Mitov
   slug: ivaylo-mitov
+  project: lm2-sec
   initials: IM
   group: PhD Fellows
   role: PhD Fellow · LM²-SEC
@@ -346,7 +357,10 @@
     end_text: "3 years"
     horizon_months: 36
     kind: phd
-  summary: Research profile to follow.
+  focus:
+    - Multilingual NLP
+    - Model security
+  summary: Ivaylo studies language-model security in LM²-SEC. His earlier work examines how to represent sentence meaning in Bulgarian, French, Hungarian and Ukrainian.
 
 - name: Lena Pickartz
   slug: lena-pickartz
@@ -361,21 +375,28 @@
     end_text: "3 years"
     horizon_months: 36
     kind: phd
-  summary: Research profile to follow.
+  focus:
+    - Knowledge graphs
+    - Digital cultural heritage
+  summary: Lena studies how to build knowledge graphs automatically from historical texts. Her PhD is part of AI:PAGE. She has also studied references to early Christian writings in Reformation correspondence.
 
 - name: Luc Raszewski
   slug: luc-raszewski
   initials: LR
-  group: Incoming
-  role: Incoming PhD Fellow · DARA
+  group: PhD Fellows
+  role: PhD Fellow · DARA
+  vbn: https://vbn.aau.dk/en/persons/luc-raszewski/
   timeline:
     label: PhD at AAU NLP
     start: "2026-11-15"
-    start_text: "Starts 15 Nov 2026"
+    start_text: "Nov 2026"
     end_text: "3 years"
     horizon_months: 36
-    kind: incoming
-  summary: Luc's DARA fellowship investigates how to preserve information diversity during language-model alignment, supervised by Dustin Wright and Johannes Bjerva.
+    kind: phd
+  focus:
+    - Model alignment
+    - Information diversity
+  summary: Luc studies how alignment training can narrow the range of ideas that language models express. Dustin Wright and Johannes Bjerva supervise his DARA fellowship.
 
 - name: Esther Ploeger
   slug: esther-ploeger

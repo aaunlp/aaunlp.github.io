@@ -1,6 +1,169 @@
+- title: "Characterizing Memorization in Diffusion Language Models: Generalized Extraction and Sampling Effects"
+  authors: "Xiaoyu Luo, Wenrui Yu, Qiongxiu Li, and Johannes Bjerva"
+  venue: "NeurIPS 2026"
+  year: 2026
+  type: Conference paper
+  url: https://vbn.aau.dk/en/publications/characterizing-memorization-in-diffusion-language-models-generali/
+  faculty: [Johannes Bjerva]
+  themes: ["Security, Privacy & Safety"]
+  impact: "Shows how the number of sampling steps affects the likelihood of a diffusion language model reproducing training text verbatim."
+
+- title: "Retrieving Patristic References and Modelling Topics in Bullinger’s Reformation Correspondence"
+  authors: "Lena Pickartz, Philipp Schaer, and Phillip B. Ströbel"
+  venue: "arXiv · Accepted at CHR 2027"
+  year: 2026
+  type: Preprint
+  url: https://arxiv.org/abs/2611.25247
+  faculty: []
+  themes: ["Knowledge, Evidence & Reasoning", "Communities, Domains & Consequences"]
+  impact: "Investigates how to find references to early Christian writings and trace recurring topics in Heinrich Bullinger’s correspondence."
+
+- title: "When Topology Betrays Privacy: Lattice-Based Reconstruction Attacks on Secure Aggregation in Decentralized Federated Learning"
+  authors: "Wenrui Yu, Changlong Ji, Johannes Bjerva, and Qiongxiu Li"
+  venue: "CCS 2026"
+  year: 2026
+  type: Conference paper
+  url: https://vbn.aau.dk/en/publications/when-topology-betrays-privacy-lattice-based-reconstruction-attack/
+  faculty: [Johannes Bjerva]
+  themes: ["Security, Privacy & Safety"]
+  impact: "Shows how colluding nodes can reconstruct private model updates from local secure aggregates in sparse decentralized federated learning, enabling recovery of private training data."
+
+- title: "Automatic Evaluation of Mental Health Stigma in Online Communication"
+  authors: "Naomi Baes, Jemima Kang, Nick Haslam, Chris Groot, Alsa Wu, Luc Raszewski, and Yulia Otmakhova"
+  venue: "AACL-IJCNLP 2026"
+  year: 2026
+  type: Conference paper
+  url: https://aclanthology.org/2026.aacl-long.120/
+  faculty: []
+  themes: ["Communities, Domains & Consequences", "Factuality, Reliability & Evaluation"]
+
+- title: "An Analysis of Source-Side Diversity in Machine Translation Evaluation"
+  authors: "Esther Ploeger, Johannes Bjerva, Dong Nguyen, and Robert Östling"
+  venue: "WMT 2026"
+  year: 2026
+  type: Conference paper
+  url: https://vbn.aau.dk/en/publications/an-analysis-of-source-side-diversity-in-machine-translation-evalu/
+  proceedings: https://aclanthology.org/2026.wmt-main.31/
+  faculty: [Johannes Bjerva]
+  themes: ["Multilingual & Lower-Resource NLP", "Factuality, Reliability & Evaluation"]
+  impact: "Shows how repeated or very similar source sentences can make translation systems harder to distinguish and confidence intervals appear too narrow."
+
+- title: "What and Whose Knowledge? Measuring Epistemic Diversity in Large Language Models"
+  authors: "Dustin Wright, Sarah Masud, Jared Moore, Srishti Yadav, Maria Antoniak, Peter Ebert Christensen, Chan Young Park, and Isabelle Augenstein"
+  venue: "EMNLP 2026"
+  year: 2026
+  type: Conference paper
+  url: https://vbn.aau.dk/en/publications/epistemic-diversity-and-knowledge-collapse-in-large-language-mode/
+  proceedings: https://aclanthology.org/2026.emnlp-main.1542/
+  faculty: [Dustin Wright]
+  themes: ["Communities, Domains & Consequences", "Factuality, Reliability & Evaluation"]
+  impact: "Measures the diversity of claims in language-model outputs across topics and cultural contexts."
+  featured: true
+  feature_order: 2
+
+- title: "QQ: A Language Metadata Toolkit for Multilingual NLP"
+  authors: "Wessel Poelman, Yiyi Chen, and Miryam de Lhoneux"
+  venue: "EMNLP 2026 · System Demonstrations"
+  year: 2026
+  type: Demonstration paper
+  url: https://vbn.aau.dk/en/publications/qq-a-toolkit-for-language-identifiers-and-metadata/
+  proceedings: https://aclanthology.org/2026.emnlp-demos.27/
+  faculty: []
+  themes: ["Multilingual & Lower-Resource NLP", "Language, Meaning & Typology"]
+
+- title: "TBLS: Transition-Based Language Similarity through Activation Perturbation"
+  authors: "Tao Ren, Johannes Bjerva, and Qiongxiu Li"
+  venue: "EMNLP 2026"
+  year: 2026
+  type: Conference paper
+  url: https://vbn.aau.dk/en/publications/tbls-transition-based-language-similarity-through-activation-pert/
+  proceedings: https://aclanthology.org/2026.emnlp-main.466/
+  faculty: [Johannes Bjerva]
+  themes: ["Multilingual & Lower-Resource NLP", "Language, Meaning & Typology"]
+  impact: "Measures language similarity through perturbation-induced cross-lingual transitions, finding stable structure across multilingual models and datasets."
+
+- title: "When Discourse Pressures Conflict: Information Structure in Vision-Language Model Outputs"
+  authors: "Marcell Fekete, Johannes Bjerva, and Tamás Káldi"
+  venue: "EMNLP 2026"
+  year: 2026
+  type: Conference paper
+  url: https://vbn.aau.dk/en/publications/when-discourse-pressures-conflict-information-structure-in-vision/
+  proceedings: https://aclanthology.org/2026.emnlp-main.1499/
+  faculty: [Johannes Bjerva]
+  themes: ["Language, Meaning & Typology", "Factuality, Reliability & Evaluation"]
+  impact: "Shows that vision-language models respond to discourse context in Hungarian but compress interacting information-structural pressures into narrow patterns."
+  featured: true
+  feature_order: 6
+
+- title: "Few-shot Semantic Recovery Attacks on Image Embeddings"
+  authors: "Yiyi Chen, Qiongkai Xu, and Johannes Bjerva"
+  venue: "EMNLP 2026"
+  year: 2026
+  type: Conference paper
+  url: https://vbn.aau.dk/en/publications/few-shot-semantic-recovery-attacks-on-image-embeddings/
+  proceedings: https://aclanthology.org/2026.emnlp-main.2368/
+  faculty: [Johannes Bjerva]
+  themes: ["Security, Privacy & Safety"]
+  impact: "Introduces a few-shot black-box method for recovering captions and sensitive attributes from image embeddings, and tests the utility cost of current defences."
+
+- title: "Investigating Multi-Cultural Value Selection Biases in LLMs"
+  authors: "Siddhesh Pawar, Arnav Arora, Dustin Wright, Dirk Hovy, and Isabelle Augenstein"
+  venue: "arXiv"
+  year: 2026
+  type: Preprint
+  url: https://arxiv.org/abs/2610.31199
+  faculty: [Dustin Wright]
+  themes: ["Multilingual & Lower-Resource NLP", "Communities, Domains & Consequences"]
+
+- title: "Embedding Inversion Attacks on Multilingual and Multimodal Models"
+  authors: "Yiyi Chen"
+  venue: "Aalborg University"
+  year: 2026
+  type: PhD thesis
+  url: https://vbn.aau.dk/en/publications/embedding-inversion-attacks-on-multilingual-and-multimodal-models/
+  faculty: []
+  themes: ["Security, Privacy & Safety", "Multilingual & Lower-Resource NLP"]
+
+- title: "Through a Linguistic Lens: Language Models Through Typology, Morphosyntax, and Information Structure"
+  authors: "Marcell Fekete"
+  venue: "Aalborg University"
+  year: 2026
+  type: PhD thesis
+  url: https://vbn.aau.dk/en/publications/through-a-linguistic-lens-language-models-through-typology-morpho/
+  faculty: []
+  themes: ["Language, Meaning & Typology", "Multilingual & Lower-Resource NLP"]
+
+- title: "Cost-Aware Mixture-of-Experts Coordination for Model Markets"
+  authors: "Yizhou Ma, Wenbo Wu, Xikun Jiang, Zhuoqin Yang, and Luis-Daniel Ibáñez"
+  venue: "arXiv"
+  year: 2026
+  type: Preprint
+  url: https://arxiv.org/abs/2610.11908
+  faculty: [Xikun Jiang]
+  themes: ["Factuality, Reliability & Evaluation", "Communities, Domains & Consequences"]
+
+- title: "FedNereus: Incentive-Aware Heterogeneous Federated Learning under Resource Constraint"
+  authors: "Fuyuan Xia, Chenhao Ying, Xikun Jiang, Weiting Zhang, Haiming Jin, Jie Li, and Yuan Luo"
+  venue: "IEEE Transactions on Computers"
+  year: 2026
+  type: Journal article
+  url: https://doi.org/10.1109/TC.2026.3713425
+  faculty: [Xikun Jiang]
+  themes: ["Communities, Domains & Consequences", "Factuality, Reliability & Evaluation"]
+
+- title: "Survey on Verifiable Machine Learning"
+  authors: "He Lyu, Xikun Jiang, Boris Düdder, and Yuya Sasaki"
+  venue: "ACM Computing Surveys"
+  year: 2026
+  type: Journal article
+  url: https://doi.org/10.1145/3847111
+  faculty: [Xikun Jiang]
+  themes: ["Security, Privacy & Safety", "Factuality, Reliability & Evaluation"]
+  impact: "Compares 222 studies of machine learning verification, including what each method guarantees and its cost."
+
 - title: "Capable yet Parsimonious: Extracting and Characterizing Hidden Chain-of-Thought in Frontier Models"
   authors: "Xiaoyu Luo, Tao Ren, Wenrui Yu, Xiao Li, Qiongxiu Li, and Johannes Bjerva"
-  venue: "arXiv · Preprint"
+  venue: "arXiv"
   year: 2026
   type: Preprint
   url: https://vbn.aau.dk/en/publications/capable-yet-parsimonious-extracting-and-characterizing-hidden-cha/
@@ -8,17 +171,18 @@
   themes: ["Knowledge, Evidence & Reasoning", "Factuality, Reliability & Evaluation", "Security, Privacy & Safety"]
 
 - title: "A Hierarchical Evaluation Framework for LLM-driven Threat Modelling Tools"
-  authors: "Josephine Marie Bakka, Tobias Worm Bøgedal, Andreas Kjeldgaard Brandhøj, and Johannes Bjerva"
+  authors: "Josephine Marie Bakka, Andreas Kjeldgaard Brandhøj, Tobias Worm Bøgedal, and Johannes Bjerva"
   venue: "SECRYPT 2026"
   year: 2026
   type: Conference paper
   url: https://vbn.aau.dk/en/publications/a-hierarchical-evaluation-framework-for-llm-driven-threat-modelli/
+  proceedings: https://www.scitepress.org/PublishedPapers/2026/150004/
   faculty: [Johannes Bjerva]
   themes: ["Security, Privacy & Safety", "Factuality, Reliability & Evaluation"]
 
 - title: "SigmaScale: LLM Compression with SVD-based Low-Rank Decomposition and Learned Scaling Matrices"
   authors: "Ernests Lavrinovics, Marco Letizia, Roy Janco, Shai Segal, Johannes Bjerva, and Maurizio Pierini"
-  venue: "arXiv · Preprint"
+  venue: "arXiv"
   year: 2026
   type: Preprint
   url: https://vbn.aau.dk/en/publications/sigmascale-llm-compression-with-svd-based-low-rank-decomposition-/
@@ -31,6 +195,7 @@
   year: 2026
   type: Conference paper
   url: https://vbn.aau.dk/en/publications/hifi-kpi-a-dataset-for-hierarchical-kpi-extraction-from-earnings--2/
+  proceedings: https://aclanthology.org/2026.lrec-1.30/
   faculty: [Johannes Bjerva]
   themes: ["Knowledge, Evidence & Reasoning", "Communities, Domains & Consequences"]
 
@@ -40,21 +205,13 @@
   year: 2026
   type: Conference paper
   url: https://vbn.aau.dk/en/publications/sefl-a-framework-for-generating-synthetic-educational-assignment--2/
+  proceedings: https://aclanthology.org/2026.lrec-1.811/
   faculty: [Johannes Bjerva]
   themes: ["Communities, Domains & Consequences", "Factuality, Reliability & Evaluation"]
 
-- title: "Characterizing Memorization in Diffusion Language Models: Generalized Extraction and Sampling Effects"
-  authors: "Xiaoyu Luo, Wenrui Yu, Qiongxiu Li, and Johannes Bjerva"
-  venue: "NeurIPS 2026 · Accepted"
-  year: 2026
-  type: Conference paper
-  url: https://vbn.aau.dk/en/publications/characterizing-memorization-in-diffusion-language-models-generali/
-  faculty: [Johannes Bjerva]
-  themes: ["Security, Privacy & Safety"]
-
 - title: "Semantic Leakage from Image Embeddings"
   authors: "Yiyi Chen, Qiongkai Xu, Desmond Elliott, Qiongxiu Li, and Johannes Bjerva"
-  venue: "arXiv · Preprint"
+  venue: "arXiv"
   year: 2026
   type: Preprint
   url: https://vbn.aau.dk/en/publications/semantic-leakage-from-image-embeddings/
@@ -63,7 +220,7 @@
 
 - title: "Knowledgeless Language Models: Suppressing Parametric Recall for Evidence-Grounded Language Modeling"
   authors: "Roi Cohen, Yvan Carré, Nick Lechtenbörger, Hendrik Droste, Lucas Kerschke, Russa Biswas, Gerard de Melo, and Jan Buys"
-  venue: "arXiv · Preprint"
+  venue: "arXiv"
   year: 2026
   type: Preprint
   url: https://arxiv.org/abs/2607.12831
@@ -72,7 +229,7 @@
 
 - title: "APEX: Probing Neural Networks via Activation Perturbation"
   authors: "Tao Ren, Xiaoyu Luo, and Qiongxiu Li"
-  venue: "arXiv · Preprint"
+  venue: "arXiv"
   year: 2026
   type: Preprint
   url: https://vbn.aau.dk/en/publications/apex-probing-neural-networks-via-activation-perturbation/
@@ -88,75 +245,13 @@
   faculty: []
   themes: ["Security, Privacy & Safety", "Factuality, Reliability & Evaluation"]
 
-- title: "When Topology Betrays Privacy: Lattice-Based Reconstruction Attacks on Secure Aggregation in Decentralized Federated Learning"
-  authors: "Wenrui Yu, Changlong Ji, Johannes Bjerva, and Qiongxiu Li"
-  venue: "CCS 2026 · Accepted"
-  year: 2026
-  type: Conference paper
-  url: https://vbn.aau.dk/en/publications/when-topology-betrays-privacy-lattice-based-reconstruction-attack/
-  faculty: [Johannes Bjerva]
-  themes: ["Security, Privacy & Safety"]
-  impact: "Shows how colluding nodes can reconstruct private model updates from local secure aggregates in sparse decentralized federated learning, enabling recovery of private training data."
-
-- title: "What and Whose Knowledge? Measuring Epistemic Diversity in Large Language Models"
-  authors: "Dustin Wright, Sarah Masud, Jared Moore, Srishti Yadav, Maria Antoniak, Peter Ebert Christensen, Chan Young Park, and Isabelle Augenstein"
-  venue: "EMNLP 2026 · Accepted"
-  year: 2026
-  type: Conference paper
-  url: https://vbn.aau.dk/en/publications/epistemic-diversity-and-knowledge-collapse-in-large-language-mode/
-  faculty: [Dustin Wright]
-  themes: ["Communities, Domains & Consequences", "Factuality, Reliability & Evaluation"]
-  impact: "Measures the diversity of claims in language-model outputs across topics and cultural contexts."
-  featured: true
-  feature_order: 2
-
-- title: "QQ: A Language Metadata Toolkit for Multilingual NLP"
-  authors: "Wessel Poelman, Yiyi Chen, and Miryam de Lhoneux"
-  venue: "EMNLP 2026 · System Demonstrations · Accepted"
-  year: 2026
-  type: Demonstration paper
-  url: https://vbn.aau.dk/en/publications/qq-a-toolkit-for-language-identifiers-and-metadata/
-  faculty: []
-  themes: ["Multilingual & Lower-Resource NLP", "Language, Meaning & Typology"]
-
-- title: "TBLS: Transition-Based Language Similarity through Activation Perturbation"
-  authors: "Tao Ren, Johannes Bjerva, and Qiongxiu Li"
-  venue: "EMNLP 2026"
-  year: 2026
-  type: Conference paper
-  url: https://vbn.aau.dk/en/publications/tbls-transition-based-language-similarity-through-activation-pert/
-  faculty: [Johannes Bjerva]
-  themes: ["Multilingual & Lower-Resource NLP", "Language, Meaning & Typology"]
-  impact: "Measures language similarity through perturbation-induced cross-lingual transitions, finding stable structure across multilingual models and datasets."
-
-- title: "When Discourse Pressures Conflict: Information Structure in Vision-Language Model Outputs"
-  authors: "Marcell Fekete, Johannes Bjerva, and Tamás Káldi"
-  venue: "EMNLP 2026"
-  year: 2026
-  type: Conference paper
-  url: https://vbn.aau.dk/en/publications/when-discourse-pressures-conflict-information-structure-in-vision/
-  faculty: [Johannes Bjerva]
-  themes: ["Language, Meaning & Typology", "Factuality, Reliability & Evaluation"]
-  impact: "Shows that vision-language models respond to discourse context in Hungarian but compress interacting information-structural pressures into narrow patterns."
-  featured: true
-  feature_order: 6
-
-- title: "Few-shot Semantic Recovery Attacks on Image Embeddings"
-  authors: "Yiyi Chen, Qiongkai Xu, and Johannes Bjerva"
-  venue: "EMNLP 2026"
-  year: 2026
-  type: Conference paper
-  url: https://vbn.aau.dk/en/publications/few-shot-semantic-recovery-attacks-on-image-embeddings/
-  faculty: [Johannes Bjerva]
-  themes: ["Security, Privacy & Safety"]
-  impact: "Introduces a few-shot black-box method for recovering captions and sensitive attributes from image embeddings, and tests the utility cost of current defences."
-
 - title: "Do LLMs Really Memorize Personally Identifiable Information? Revisiting PII Leakage with a Cue-Controlled Memorization Framework"
   authors: "Xiaoyu Luo, Yiyi Chen, Qiongxiu Li, and Johannes Bjerva"
   venue: "ACL 2026"
   year: 2026
   type: Conference paper
   url: https://vbn.aau.dk/en/publications/do-llms-really-memorize-personally-identifiable-information-revis-2/
+  proceedings: https://aclanthology.org/2026.acl-long.1560/
   faculty: [Johannes Bjerva]
   themes: ["Security, Privacy & Safety", "Multilingual & Lower-Resource NLP"]
   impact: "Separates genuine memorisation from reconstruction enabled by lexical cues across 32 languages, tightening the evidential standard for claims about PII leakage."
@@ -169,6 +264,7 @@
   year: 2026
   type: Conference paper
   url: https://vbn.aau.dk/en/publications/multihal-multilingual-dataset-for-knowledge-graph-grounded-evalua-2/
+  proceedings: https://proceedings.mlr.press/v306/lavrinovics26a.html
   faculty: [Johannes Bjerva, Russa Biswas]
   themes: ["Knowledge, Evidence & Reasoning", "Multilingual & Lower-Resource NLP"]
   impact: "Builds a multilingual multihop benchmark from 25,900 curated knowledge-graph paths for evaluating and reducing hallucinations."
@@ -177,13 +273,14 @@
 
 - title: "How Good is Your Wikipedia? Auditing Data Quality for Low-resource and Multilingual NLP"
   authors: "Kushal Tatariya, Artur Kulmizev, Wessel Poelman, Esther Ploeger, Marcel Bollmann, Johannes Bjerva, Jiaming Luo, Heather Lent, and Miryam de Lhoneux"
-  venue: "ACL 2026"
+  venue: "ACL 2026 · SAC Highlight"
   year: 2026
   type: Conference paper
   url: https://vbn.aau.dk/en/publications/how-good-is-your-wikipedia-auditing-data-quality-for-low-resource-2/
+  proceedings: https://aclanthology.org/2026.acl-long.1373/
   faculty: [Johannes Bjerva, Heather Lent]
   themes: ["Multilingual & Lower-Resource NLP", "Factuality, Reliability & Evaluation"]
-  impact: "Audits all non-English Wikipedia editions and shows why data quality—not language coverage alone—must be a first-class concern in multilingual NLP."
+  impact: "Audits non-English Wikipedia editions and identifies data quality problems that can affect multilingual training and evaluation."
 
 - title: "Stress Testing Factual Consistency Metrics for Long-Document Summarization"
   authors: "Zain Muhammad Mujahid, Dustin Wright, and Isabelle Augenstein"
@@ -191,6 +288,7 @@
   year: 2026
   type: Conference paper
   url: https://vbn.aau.dk/en/publications/stress-testing-factual-consistency-metrics-for-long-document-summ/
+  proceedings: https://aclanthology.org/2026.acl-long.1472/
   faculty: [Dustin Wright]
   themes: ["Knowledge, Evidence & Reasoning", "Factuality, Reliability & Evaluation"]
   impact: "Demonstrates that commonly used factual-consistency metrics are brittle under controlled changes to long-document summaries."
@@ -201,6 +299,7 @@
   year: 2026
   type: Conference paper
   url: https://vbn.aau.dk/en/publications/follow-the-path-reasoning-over-knowledge-graph-paths-to-improve-l-2/
+  proceedings: https://aclanthology.org/2026.findings-acl.561/
   faculty: [Johannes Bjerva, Russa Biswas]
   themes: ["Knowledge, Evidence & Reasoning", "Factuality, Reliability & Evaluation"]
   impact: "Grounds reasoning traces in knowledge-graph paths, improving factual question answering particularly for smaller models and multihop questions."
@@ -219,7 +318,8 @@
   venue: "ACL 2026 · Industry Track"
   year: 2026
   type: Conference paper
-  url: https://aclanthology.org/2026.acl-industry.100/
+  url: https://vbn.aau.dk/en/publications/effective-performance-measurement-challenges-and-opportunities-in/
+  proceedings: https://aclanthology.org/2026.acl-industry.100/
   faculty: [Johannes Bjerva]
   themes: ["Knowledge, Evidence & Reasoning", "Communities, Domains & Consequences"]
 
@@ -229,6 +329,7 @@
   year: 2026
   type: Conference paper
   url: https://vbn.aau.dk/en/publications/towards-understanding-professional-ai-assistant-use-human-in-the-/
+  proceedings: https://doi.org/10.1145/3774905.3794645
   faculty: [Johannes Bjerva]
   themes: ["Factuality, Reliability & Evaluation", "Communities, Domains & Consequences"]
 
@@ -238,8 +339,96 @@
   year: 2026
   type: Conference paper
   url: https://vbn.aau.dk/en/publications/real-or-robotic-assessing-whether-llms-accurately-simulate-qualit/
+  proceedings: https://aclanthology.org/2026.findings-acl.2060/
   faculty: [Dustin Wright]
   themes: ["Factuality, Reliability & Evaluation", "Communities, Domains & Consequences"]
+
+- title: "Breaking the Illusion: Consensus-Based Generative Mitigation of Adversarial Illusions in Multi-Modal Embeddings"
+  authors: "Fatemeh Akbarian, Anahita Baninajjar, Yingyi Zhang, Ananth Balashankar, and Amir Aminifar"
+  venue: "Findings of CVPR 2026"
+  year: 2026
+  type: Conference paper
+  url: https://arxiv.org/abs/2511.21893
+  faculty: []
+  themes: ["Security, Privacy & Safety", "Factuality, Reliability & Evaluation"]
+
+- title: "A Multidimensional Computational Analysis of Dehumanization in Incel Discourse"
+  authors: "Naomi Baes, Luc Raszewski, Ekaterina Vylomova, Nick Haslam, and Christine de Kock"
+  venue: "ICWSM 2026"
+  year: 2026
+  type: Conference paper
+  url: https://vbn.aau.dk/en/publications/a-multidimensional-computational-analysis-of-dehumanization-in-in/
+  proceedings: https://doi.org/10.1609/icwsm.v20i1.42632
+  faculty: []
+  themes: ["Communities, Domains & Consequences", "Language, Meaning & Typology"]
+
+- title: "AMR Parsing beyond English: An Experiment on Bulgarian, French, Hungarian and Ukrainian"
+  authors: "Ivaylo Mitov, Tadzhat Marharian, Zsofia F. Hauk, Samba Fall, Maxime Amblard, and Bruno Guillaume"
+  venue: "LREC 2026"
+  year: 2026
+  type: Conference paper
+  url: https://vbn.aau.dk/en/publications/amr-parsing-beyond-english-an-experiment-on-bulgarian-french-hung/
+  proceedings: https://aclanthology.org/2026.lrec-1.764/
+  faculty: []
+  themes: ["Language, Meaning & Typology", "Multilingual & Lower-Resource NLP"]
+
+- title: "The Role of Linguistic Typology in Natural Language Processing"
+  authors: "Esther Ploeger"
+  venue: "Aalborg University"
+  year: 2025
+  type: PhD thesis
+  url: https://vbn.aau.dk/en/publications/the-role-of-linguistic-typology-in-natural-language-processing/
+  faculty: []
+  themes: ["Multilingual & Lower-Resource NLP", "Language, Meaning & Typology"]
+
+- title: "We Need to Measure Data Diversity in NLP — Better and Broader"
+  authors: "Dong Nguyen and Esther Ploeger"
+  venue: "EMNLP 2025"
+  year: 2025
+  type: Conference paper
+  url: https://vbn.aau.dk/en/publications/we-need-to-measure-data-diversity-in-nlp-better-and-broader/
+  proceedings: https://aclanthology.org/2025.emnlp-main.445/
+  faculty: []
+  themes: ["Multilingual & Lower-Resource NLP", "Factuality, Reliability & Evaluation"]
+
+- title: "DistaLs: a Comprehensive Collection of Language Distance Measures"
+  authors: "Rob van der Goot, Esther Ploeger, Verena Blaschke, and Tanja Samardžić"
+  venue: "EMNLP 2025 · System Demonstrations"
+  year: 2025
+  type: Demonstration paper
+  url: https://vbn.aau.dk/en/publications/distals-a-comprehensive-collection-of-language-distance-measures/
+  proceedings: https://aclanthology.org/2025.emnlp-demos.23/
+  faculty: []
+  themes: ["Multilingual & Lower-Resource NLP", "Language, Meaning & Typology"]
+
+- title: "Cross-Lingual Sentence-Level Skill Identification in English and Danish Job Advertisements"
+  authors: "Nurlan Musazade, Mike Zhang, and József Mezei"
+  venue: "ICNLSP 2025"
+  year: 2025
+  type: Conference paper
+  url: https://vbn.aau.dk/en/publications/cross-lingual-sentence-level-skill-identification-in-english-and-/
+  proceedings: https://aclanthology.org/2025.icnlsp-1.40/
+  faculty: []
+  themes: ["Communities, Domains & Consequences", "Multilingual & Lower-Resource NLP"]
+
+- title: "Detecting Sockpuppetry on Wikipedia Using Meta-Learning"
+  authors: "Luc Raszewski and Christine de Kock"
+  venue: "ACL 2025"
+  year: 2025
+  type: Conference paper
+  url: https://aclanthology.org/2025.acl-long.1083/
+  faculty: []
+  themes: ["Communities, Domains & Consequences", "Security, Privacy & Safety"]
+
+- title: "Multi-perspective Alignment for Increasing Naturalness in Neural Machine Translation"
+  authors: "Huiyuan Lai, Esther Ploeger, Rik van Noord, and Antonio Toral"
+  venue: "ACL 2025"
+  year: 2025
+  type: Conference paper
+  url: https://vbn.aau.dk/en/publications/multi-perspective-alignment-for-increasing-naturalness-in-neural-/
+  proceedings: https://aclanthology.org/2025.acl-long.1361/
+  faculty: []
+  themes: ["Language, Meaning & Typology", "Multilingual & Lower-Resource NLP"]
 
 - title: "Scaling Course Evaluations with Large Language Models: Semester-level Digestible Student Feedback for Program Leaders"
   authors: "Mike Zhang, Euan Lindsay, Maj-Britt Quitzau, and Johannes Bjerva"
@@ -252,7 +441,7 @@
 
 - title: "LAGO: Few-shot Crosslingual Embedding Inversion Attacks via Language Similarity-Aware Graph Optimization"
   authors: "Wenrui Yu, Yiyi Chen, Johannes Bjerva, Sokol Kosta, and Qiongxiu Li"
-  venue: "arXiv · Preprint"
+  venue: "arXiv"
   year: 2025
   type: Preprint
   url: https://vbn.aau.dk/en/publications/lago-few-shot-crosslingual-embedding-inversion-attacks-via-langua/
@@ -261,7 +450,7 @@
 
 - title: "Beyond Weaponization: NLP Security for Medium and Lower-Resourced Languages in Their Own Right"
   authors: "Heather Lent"
-  venue: "arXiv · Preprint"
+  venue: "arXiv"
   year: 2025
   type: Preprint
   url: https://vbn.aau.dk/en/publications/beyond-weaponization-nlp-security-for-medium-and-lower-resourced-/
@@ -270,7 +459,7 @@
 
 - title: "Draw a Portrait of Your Graph Data: An Instance-Level Profiling Framework for Graph-Structured Data"
   authors: "Tianqi Zhao, Russa Biswas, and Megha Khosla"
-  venue: "arXiv · Preprint"
+  venue: "arXiv"
   year: 2025
   type: Preprint
   url: https://vbn.aau.dk/en/publications/draw-a-portrait-of-your-graph-data-an-instance-level-profiling-fr/
@@ -279,7 +468,7 @@
 
 - title: "Modeling Public Perceptions of Science in Media"
   authors: "Jiaxin Pei, Dustin Wright, Isabelle Augenstein, and David Jurgens"
-  venue: "arXiv · Preprint"
+  venue: "arXiv"
   year: 2025
   type: Preprint
   url: https://vbn.aau.dk/en/publications/modeling-public-perceptions-of-science-in-media/

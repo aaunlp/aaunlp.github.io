@@ -15,7 +15,7 @@
   </div>
 </section>
 
-<nav class="section-index people-section-index" aria-label="People sections"><div class="shell"><a href="#faculty">Faculty</a><a href="#research-staff">Research staff</a><a href="#phd-fellows">PhD fellows</a><a href="#incoming">Incoming</a><a href="#alumni">Alumni</a></div></nav>
+<nav class="section-index people-section-index" aria-label="People sections"><div class="shell"><a href="#faculty">Faculty</a><a href="#research-staff">Research staff</a><a href="#phd-fellows">PhD fellows</a>{{ if $incoming }}<a href="#incoming">Incoming</a>{{ end }}<a href="#alumni">Alumni</a></div></nav>
 
 <section class="section shell people-at-a-glance">
   <div class="people-snapshot" aria-labelledby="people-snapshot-title">
@@ -37,9 +37,8 @@
       <div>
         <article><strong>{{ len $phdGraduates }}</strong><span>{{ if eq (len $phdGraduates) 1 }}PhD graduate{{ else }}PhD graduates{{ end }}</span></article>
         <article><strong>{{ len $completedPostdocs }}</strong><span>Completed postdocs</span></article>
-        <article><strong>{{ len $incoming }}</strong><span>Joining in 2026</span></article>
+        <article><strong>{{ len (where $faculty "completed_postdoc" true) }}</strong><span>Former postdocs now on faculty</span></article>
       </div>
-      <small>Two former postdocs are now faculty in the group.</small>
     </div>
   </div>
 </section>
@@ -76,6 +75,7 @@
   </div>
 </section>
 
+{{ if $incoming }}
 <section class="section shell">
   <div class="section-heading split-heading">
     <div><p class="eyebrow">Next cohort</p><h2 id="incoming">Incoming members</h2></div>
@@ -96,6 +96,7 @@
   </div>
 </section>
 
+{{ end }}
 <section class="section section-tint alumni-section">
   <div class="shell">
     <div class="section-heading split-heading">
@@ -105,7 +106,7 @@
     <div class="people-grid compact-people">
       {{ range where site.Data.people "group" "Alumni" }}{{ partial "person-card.html" . }}{{ end }}
     </div>
-    <p class="source-note">Roster checked against official AAU/VBN records and current appointment information in September 2026. <a href="https://vbn.aau.dk/en/organisations/natural-language-processing/">View the AAU research portal record ↗</a></p>
+    <p class="source-note">Roster checked against official AAU/VBN records and current appointment information in December 2026. <a href="https://vbn.aau.dk/en/organisations/natural-language-processing/">View the AAU research portal record ↗</a></p>
   </div>
 </section>
 {{ end }}
