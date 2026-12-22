@@ -116,6 +116,7 @@
 
 - title: Digital Twins for Abundant Feedback
   acronym: DTAF
+  status: completed
   dates: 2024–2026
   funder: Villum Foundation · Synergy
   amount: DKK 3m
@@ -125,7 +126,7 @@
   themes:
     - NLP for education
     - Explainable feedback
-  summary: Builds explainable multilingual models of expert assessment to support timely, useful feedback at scale.
+  summary: Explored how multilingual models of expert assessment could give students timely feedback and explain the reasoning behind it.
   url: https://vbn.aau.dk/en/projects/digital-twins-for-abundant-feedback-novel-feedback-paradigms-via-/
   slug: dtaf
   amount_dkk: 3000000
